@@ -18,3 +18,6 @@ print("\n", laptops.groupby("brand")["price"].mean().sort_values(ascending=False
 # 4. Two laptops with lowest price per GB of RAM
 laptops["price_per_gb"] = (laptops["price"] / laptops["ram_gb"]).round(1)
 print("\n", laptops.sort_values("price_per_gb").head(2))
+
+# Print only Dell laptops
+print("\nDell laptops:\n", laptops[laptops["brand"] == "Dell"])
