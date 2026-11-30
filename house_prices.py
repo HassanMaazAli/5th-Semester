@@ -35,3 +35,6 @@ X = houses[["area", "bedrooms"]]
 y = houses["price"]
 X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2, random_state=1)
 print("\ntrain:", X_train.shape, "test:", X_test.shape)
+
+# Print the cheapest house
+print("\nCheapest house:\n", houses.sort_values("price").head(1))
