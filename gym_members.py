@@ -27,3 +27,6 @@ y = members["renewed"].to_numpy()
 
 print("X:", X.shape, "y:", y.shape)
 print(X[:2])
+
+# Print how many members renewed and how many did not
+print("\nRenewal counts:\n", members["renewed"].value_counts())
